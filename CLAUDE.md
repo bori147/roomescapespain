@@ -19,7 +19,7 @@ node tests/run.js 3             # solo la temporada 3
 node tests/shots.js shots       # capturas de 32 escenas en todos los tamaños + sondas de maquetación (necesita Edge o Chrome instalado)
 npx serve .                     # jugar en local
 ```
-- Antes de cada publicación: lista de `docs/PUBLICAR.md` (pruebas, capturas, **subir todos los `?v=` a la vez**; ahora van por `?v=9`, también en `legal/` y `404.html`). `npm test` falla si se mezclan números.
+- Antes de cada publicación: lista de `docs/PUBLICAR.md` (pruebas, capturas, **subir todos los `?v=` a la vez**; ahora van por `?v=10`, también en `legal/` y `404.html`). `npm test` falla si se mezclan números.
 - Realismo de las salas (`docs/AUTORIA.md` §7, sala piloto = temporada 2 nivel 1): `node tests/realism.js S-N` (escala frente a `tests/scale-catalog*.js`), `node tests/room.js S-N --debug --movil` (PNG de la sala), `node tests/scale-model.js <floorH> <cm> <base%>` (calculadora de tamaño).
 - Emoji: las salas usan imágenes Fluent 3D. Tras añadir emoji nuevos, `node tools/emoji-build.js` (copia a `img/emoji/` y regenera `js/emoji-data.js`).
 - Trabajo en paralelo por sala: worktrees anidados en `.wt/sS-NN` (excluidos en `.git/info/exclude`, que es local: vuelve a añadir `.wt/` en un clon nuevo).
@@ -40,6 +40,7 @@ npx serve .                     # jugar en local
 
 ## Estado (octubre de 2026)
 - `llms.txt` (raíz, en línea desde el 29/10/2026): resumen del juego para asistentes de IA, escrito a mano. Actualízalo si cambian las temporadas, la forma de jugar o la URL.
-- Publicado y completo: 5 temporadas. Rediseño «Ventanilla Única» y repaso de realismo (50 salas a escala real) publicados, versión `?v=9`.
+- Publicado y completo: 5 temporadas. Rediseño «Ventanilla Única» y repaso de realismo (50 salas a escala real) publicados, versión `?v=9`; desde el 04/12/2026, `?v=10` (aviso de cookies).
 - Pendiente del propietario (`docs/LEGAL.md`): correo de contacto, comprobar nombres de partidos y la marca en la OEPM, consultar los donativos con su gestor.
 - Opcional (`docs/PUBLICAR.md`): dominio propio; Cloudflare Pages si el tráfico se acerca al límite de GitHub Pages.
+- Aviso de cookies con el texto común de todas las webs del propietario (04/12/2026, con su «Sí, publica»; propuesta: https://claude.ai/artifact/BwcVc9hijD4dWps2sY6yB6): conserva el título «¿Nos dejas medir el juego?» y su tono, pero la frase dice «Usamos cookies propias y de terceros para saber hasta dónde llega la gente y qué trámites se atascan. Tu partida se guarda igual. Más información» (la AEPD pide «propias y de terceros» en la primera capa; el detalle del identificador aleatorio queda en el panel). En el panel: «Necesarias», «Analítica» y «Guardar mi selección», como en las demás webs. `js/consent.js`.
