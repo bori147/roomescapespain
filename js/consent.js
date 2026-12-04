@@ -72,7 +72,7 @@
     banner.innerHTML = `
       <div class="cc-text">
         <h2 class="cc-title" id="ccTitle"><span aria-hidden="true">🍪</span> ¿Nos dejas medir el juego?</h2>
-        <p>Solo si aceptas, contaremos —con un identificador aleatorio, nunca tu nombre— hasta dónde llega la gente y qué trámites atascan más. Tu partida se guarda igual. <a href="${cookiesUrl}">Más info</a></p>
+        <p>Usamos cookies propias y de terceros para saber hasta dónde llega la gente y qué trámites se atascan. Tu partida se guarda igual. <a href="${cookiesUrl}">Más información</a></p>
       </div>
       <div class="cc-actions">
         <button type="button" class="cc-btn" data-cc="reject">Rechazar</button>
@@ -170,7 +170,7 @@
           <p class="cc-lead">Tú decides qué medimos. Puedes cambiarlo cuando quieras desde «Configurar cookies».</p>
           <div class="cc-row">
             <div class="cc-row-t">
-              <p class="cc-name"><b id="ccTecT">Técnicas</b> <span class="cc-tag">Siempre activas</span></p>
+              <p class="cc-name"><b id="ccTecT">Necesarias</b> <span class="cc-tag">Siempre activas</span></p>
               <p class="cc-desc" id="ccTecD">Guardan tu partida, tu progreso y esta elección en tu navegador. Sin ellas el juego no puede recordar dónde te quedaste.</p>
             </div>
             <label class="cc-switch">
@@ -180,7 +180,7 @@
           </div>
           <div class="cc-row">
             <div class="cc-row-t">
-              <p class="cc-name"><b id="ccAnaT">Analíticas</b></p>
+              <p class="cc-name"><b id="ccAnaT">Analítica</b></p>
               <p class="cc-desc" id="ccAnaD">${analyticsAvailable
                 ? 'Estadísticas de uso con un identificador aleatorio (PostHog, servidores en la UE): trámites empezados y completados, pistas y tiempo de juego. Nunca tu nombre ni tus datos de contacto.'
                 : 'Ahora mismo el juego no usa analítica, así que no hay nada que activar.'}</p>
@@ -194,7 +194,7 @@
         </div>
         <div class="cc-actions">
           <button type="button" class="cc-btn" data-cc="reject">Rechazar todas</button>
-          <button type="button" class="cc-btn" data-cc="save">Guardar selección</button>
+          <button type="button" class="cc-btn" data-cc="save">Guardar mi selección</button>
           <button type="button" class="cc-btn" data-cc="accept">Aceptar todas</button>
         </div>
       </div>`;
